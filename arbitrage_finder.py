@@ -7,7 +7,7 @@ from datetime import datetime
 class KalshiClient:
     """Client for Kalshi prediction market API."""
     
-    BASE_URL = "https://api.kalshi.com/trade-api/v2"
+    BASE_URL = "https://api.elections.kalshi.com/trade-api/v2"
     
     def __init__(self):
         self.session = requests.Session()
